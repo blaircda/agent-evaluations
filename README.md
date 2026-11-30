@@ -47,6 +47,10 @@ The outputs of `launch_agent_grid.py` are:
 > - `summary.md` agent generated summary
 > - an extra log file saved to `logs/` (not uploaded here)
 
+**LIMITATIONS:**
+
+These are scripts that I run locally making use of the agentic harnesses I have available through subscriptions. This is convenient but limited in terms of model availability and in terms of safety (I have not containerised the process, as would be the cast in a fully-fledged framework like harbor for instance). 
+
 ## Physics evaluations
 
 [Link to overview](physics)
@@ -135,6 +139,12 @@ Gemini 3.8 Flash| Low | No | No | No |
 Gemini 3.8 Flash| High |<span style="color:red">**Yes**</span> | No | No |
 Gemini 4 Argon| Low | No | No | No |
 Gemini 4 Argon| High | No | No | No |
+
+### Can agents make parody physics serious?
+
+[Link to code and results](physics/snarxiv-paper-generation)
+
+I fed the agents a fake physics paper title and abstract, generated using the [snarXiv](https://snarxiv.org/), and asked them to produce either i) a fully consistent paper, or ii) a parodic paper. The results and analysis can be found [here](https://blaircda.github.io/snrXvAI/abstracts.html) 
 
 ## Finance data/coding evaluations
 
