@@ -49,7 +49,7 @@ The outputs of `launch_agent_grid.py` are:
 
 **LIMITATIONS:**
 
-These are scripts that I run locally making use of the agentic harnesses I have available through subscriptions. This is convenient but limited in terms of model availability and in terms of safety (I have not containerised the process, as would be the cast in a fully-fledged framework like harbor for instance). 
+These are scripts that I run locally making use of the agentic harnesses I have available through subscriptions. This is convenient but limited in terms of model availability and in terms of safety (I have not containerised the process, as would be the case in a fully-fledged framework like harbor for instance). 
 
 ## Physics evaluations
 
