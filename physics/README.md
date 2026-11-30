@@ -164,3 +164,23 @@ I include this as a representative example; for the models tested it's clearly t
 
 - Poor performance by Claude Haiku 5.5 low with the grading agent taking off a half a mark for some arrows pointing in the wrong direction: I would probably restore this on appeal...
 - Even poorer performance by the human examiner (me), with the grading agent catching a number of typos in the reference solutions. 
+
+## Task 3. Generating real vs parodic papers from a nonsensical title and abstract
+
+[snarxiv-paper-generation](snarxiv-paper-generation)
+
+This was an experiment where I fed the agents a fake physics paper title and abstract, generated using the [snarXiv](https://snarxiv.org/), and asked them to produce either i) a fully consistent paper, or ii) a parodic paper.
+
+Contents:
+
+`AGENTS1.md`, `AGENTS2.md` instructions for the agents, one specifying a fully consistent paper and the other a parodic
+
+`config.py` sets models, effort levels, number of agents which here must be 2, one for each different instructions file - easy to extend
+
+`launch_agent_grid.py` script which runs agents to produce papers and outputs a summary of the run data. The outputs of the `launch_agent_grid.py` are:
+> - `logs/` (not included here) JSON lines log files with the output streams of each agent run
+> - `runs/` a directory for each agent run, named according to the model and effort level, containing a copy `AGENTS.md` of the instructions the agent received and their completed paper in .tex and .pdf format
+> - `summary.csv` data summary: model, effort, time, output tokens, API cost..., 
+> - `summary.txt` agent text output summary, extracted from the logs
+
+I then manually ran agents to produce reports on the attempts to make a fully consistent paper. [See here for the writeup](https://blaircda.github.io/snrXvAI/abstracts.html) 
