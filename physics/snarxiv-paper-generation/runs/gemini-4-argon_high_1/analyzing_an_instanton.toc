@@ -1,0 +1,29 @@
+\contentsline {section}{\numberline {1}Introduction and Unified Theoretical Framework}{2}{section.1}%
+\contentsline {section}{\numberline {2}Yangian Symmetric Harmonic Analysis and Orientifold Planes in the Interstellar Medium}{4}{section.2}%
+\contentsline {subsection}{\numberline {2.1}The Yangian $Y(\mathfrak {g})$ and Twisted Yangian Orientifold Reduction}{4}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Yangian Symmetric Harmonic Analysis on $\mathfrak {M}_{k,N}^\Omega $}{5}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Orientifold Planes in the Interstellar Medium}{6}{subsection.2.3}%
+\contentsline {section}{\numberline {3}Classifying Fragmentation Functions and the $\text {AdS}_m/S^n$ Correspondence}{7}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Light-Cone Operator Definition and Mellin--Yangian Evolution}{7}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Classification of Fragmentation Functions}{8}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Holographic Realization and the $\text {AdS}_m/S^n$ Correspondence}{9}{subsection.3.3}%
+\contentsline {section}{\numberline {4}Cosmic Rays in the Early Universe, Planck-Scale Inflation, and Longitudinal Dark Energy in M-Theory via Dilation Symmetry}{11}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Evaluating Cosmic Rays in the Early Universe and a Check of Inflation at the Planck Scale}{11}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Compactification of Duality in Longitudinal Models of Dark Energy in M-Theory}{12}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Incorporation via Dilation Symmetry}{13}{subsection.4.3}%
+\contentsline {section}{\numberline {5}Landau--Ginzburg Models and the Leading Class of Planck Models}{14}{section.5}%
+\contentsline {subsection}{\numberline {5.1}From Gauged Linear Sigma Models to the Landau--Ginzburg Phase at the Planck Scale}{14}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Instanton Gradient Flows in the Landau--Ginzburg Model}{15}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Opening Up a Leading Class of Planck Models $\mathfrak {P}_{\text {LG}}$}{15}{subsection.5.3}%
+\contentsline {section}{\numberline {6}Evidence for Type~IIB Superstring Theory and Comparison with Work by Witten}{17}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Convergent Evidence for Type~IIB Superstring Theory}{17}{subsection.6.1}%
+\contentsline {paragraph}{1. Exact $SL(2,\mathbb {Z})$ Modular Completion of the Landau--Ginzburg Planck Models.}{17}{section*.2}%
+\contentsline {paragraph}{2. Selection of $\text {AdS}_5 \times S^5$ from Classifying Fragmentation Functions.}{17}{section*.3}%
+\contentsline {paragraph}{3. Compactification of M-Theory Longitudinal Dark Energy Duality.}{18}{section*.4}%
+\contentsline {paragraph}{4. Twisted Yangian Orientifold Spectrum in the Interstellar Medium.}{18}{section*.5}%
+\contentsline {subsection}{\numberline {6.2}Detailed Comparison with Work Done by Witten}{18}{subsection.6.2}%
+\contentsline {section}{\numberline {7}Conclusions}{19}{section.7}%
+\contentsline {section}{\numberline {A}Proof of Twisted Yangian Orthogonality and Reflection Eigenvalues on $\mathfrak {M}_{k,N}^\Omega $}{20}{appendix.A}%
+\contentsline {section}{\numberline {B}Evaluation of the Holographic Mellin Fragmentation Kernel and Dilation Ward Identity}{21}{appendix.B}%
+\contentsline {subsection}{\numberline {B.1}One-Loop and Instanton Weyl Anomaly of the $\text {AdS}_m \times S^n$ Fragmentation Kernel}{21}{subsection.B.1}%
+\contentsline {subsection}{\numberline {B.2}Derivation of the Dilation Symmetry RG Bridge (\ref {eq:dilation_bridge})}{21}{subsection.B.2}%

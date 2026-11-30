@@ -1,0 +1,28 @@
+\contentsline {section}{\numberline {1}Introduction}{2}{section.1}%
+\contentsline {section}{\numberline {2}The instanton and its moduli space}{3}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Collective coordinates}{3}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Large $N$ and $\mathrm {AdS}_5\times S^5$}{4}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}General $\mathrm {AdS}_m\times S^n$}{4}{subsection.2.3}%
+\contentsline {section}{\numberline {3}Yangian symmetric harmonic analysis}{4}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Harmonic analysis on $\mathbb {H}^m$}{4}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Harmonic analysis on $S^n$}{5}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}The Yangian and its bilocal generators}{5}{subsection.3.3}%
+\contentsline {section}{\numberline {4}Orientifold planes in the instanton medium}{6}{section.4}%
+\contentsline {subsection}{\numberline {4.1}The dilute medium}{6}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}The orientifold projection}{6}{subsection.4.2}%
+\contentsline {paragraph}{Example: $n=3$.}{7}{section*.2}%
+\contentsline {section}{\numberline {5}Fragmentation functions and the $\mathrm {AdS}_m/S^n$ correspondence}{7}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Definition}{7}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Classification}{8}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Translation to $\mathrm {AdS}_m$}{8}{subsection.5.3}%
+\contentsline {section}{\numberline {6}Instanton cosmology and dilation symmetry}{9}{section.6}%
+\contentsline {subsection}{\numberline {6.1}A modulus and its instanton}{9}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}The dilation-invariant bound}{9}{subsection.6.2}%
+\contentsline {subsection}{\numberline {6.3}Check of inflation at the Planck scale}{9}{subsection.6.3}%
+\contentsline {subsection}{\numberline {6.4}Longitudinal dark energy}{10}{subsection.6.4}%
+\contentsline {subsection}{\numberline {6.5}Cosmic rays in the early universe}{10}{subsection.6.5}%
+\contentsline {section}{\numberline {7}Landau--Ginzburg models and type IIB}{10}{section.7}%
+\contentsline {subsection}{\numberline {7.1}A Landau--Ginzburg model}{10}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}The Landau--Ginzburg orientifold}{11}{subsection.7.2}%
+\contentsline {subsection}{\numberline {7.3}Evidence for type IIB}{11}{subsection.7.3}%
+\contentsline {section}{\numberline {8}Discussion and comparison with Witten}{12}{section.8}%

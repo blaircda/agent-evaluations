@@ -1,0 +1,1076 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathtools}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=green!40!black,urlcolor=blue!60!black]{hyperref}
+
+\numberwithin{equation}{section}
+
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{lemma}[proposition]{Lemma}
+\newtheorem{corollary}[proposition]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[proposition]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[proposition]{Remark}
+
+\newcommand{\AdS}{\mathrm{AdS}}
+\newcommand{\Mp}{M_{\rm Pl}}
+\newcommand{\RP}{\mathbb{RP}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Hyp}{\mathbb{H}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\Vol}{\mathrm{Vol}}
+\newcommand{\tr}{\operatorname{tr}}
+
+\title{Analyzing an Instanton}
+\author{[Author name]\\[2pt]
+\small [Affiliation]}
+\date{November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Using the behavior of Yangian symmetric harmonic analysis, we understand orientifold planes in the interstellar medium. Next, from classifying fragmentation functions, we study the $AdS_m/S^n$ correspondence. While evaluating cosmic rays in the early universe, we derive that a check of inflation at the Planck scale can be incorporated into a compactification of duality in longitudinal models of dark energy (taking into account M-Theory ), by dilation symmetry. In short, recently, work on a Landau-Ginzburg model has opened up a leading class of Planck models. Inspired by this, we find evidence for type IIB. Our results are similar to work done by Witten.
+\end{abstract}
+
+\tableofcontents
+
+%=====================================================================
+\section{Introduction}
+\label{sec:intro}
+%=====================================================================
+
+The Yang--Mills instanton~\cite{Belavin:1975fg} is the simplest
+non-perturbative object in four-dimensional gauge theory, and it has a
+way of reappearing in every corner of string theory. Its moduli space
+already contains, in embryonic form, the geometry of anti-de~Sitter
+space: the position $x^\mu$ and the size $\rho$ of a single instanton
+parametrize the upper half-space, and in maximally supersymmetric
+Yang--Mills theory at large $N$ the collective-coordinate measure is
+precisely the invariant measure on $\AdS_5\times S^5$~\cite{Dorey:1999pd}.
+This observation, which provided one of the earliest quantitative
+non-perturbative tests of the AdS/CFT
+correspondence~\cite{Maldacena:1997re,Gubser:1998bc,Witten:1998qj}
+by matching the D-instanton effects of~\cite{Green:1997tv}, motivates
+the point of view of the present paper: \emph{analyzing an instanton} means doing
+harmonic analysis on its moduli space, and many apparently unrelated
+questions---holography, orientifolds, the spectrum of decay products,
+axion cosmology, and $SL(2,\Z)$ duality of type IIB string theory---can be
+phrased as questions about that harmonic analysis.
+
+Since several phrases in the abstract are used in a specific technical
+sense, we fix the terminology at the outset.
+
+\begin{itemize}
+\item \textbf{Yangian symmetric harmonic analysis.} The decomposition
+  of functions on the $k$-instanton moduli space into representations of
+  the isometry algebra $\mathfrak g$ of $\AdS_m\times S^n$, refined by the
+  action of the level-one generators of the Yangian
+  $Y(\mathfrak g)$~\cite{Drinfeld:1985rx} realized as bilocal
+  operators on the $k$ constituents (Section~\ref{sec:yangian}).
+\item \textbf{Interstellar medium.} We borrow this phrase for the
+  \emph{dilute instanton gas}: a Euclidean ensemble of instantons
+  (``stars'') whose typical separation is large compared to their size,
+  so that the space between them is nearly empty. The diluteness of this
+  medium is quantified by a packing fraction~\eqref{eq:packing}.
+  Orientifold planes act on this medium through a $\Z_2$ projection of
+  the moduli space (Section~\ref{sec:orientifold}).
+\item \textbf{Fragmentation functions.} By analogy with the QCD
+  definition~\cite{Collins:1981uw}, the probability distribution
+  describing how a localized instanton source distributes its weight over
+  Kaluza--Klein (KK) harmonics on $S^n$, together with its continuum
+  limit (Section~\ref{sec:fragmentation}).
+\item \textbf{The $\AdS_m/S^n$ correspondence.} The family of
+  holographic dualities on backgrounds $\AdS_m\times S^n$ with
+  $m=d+1$, of which $\AdS_5\times S^5$, $\AdS_4\times S^7$, $\AdS_7\times
+  S^4$ and $\AdS_3\times S^3$ are the best-known members.
+\item \textbf{Longitudinal models of dark energy.} Models in which
+  dark energy is the potential energy of the axionic (``longitudinal'')
+  direction of a complex modulus $T=s+ia$, as opposed to the saxionic
+  (``transverse'') direction $s$ (Section~\ref{sec:cosmo}).
+\item \textbf{Cosmic rays in the early universe.} The high-energy KK
+  quanta produced when an instanton-induced coupling transfers the energy
+  of the inflaton to the tower of harmonics on the compact space.
+\item \textbf{Dilation symmetry.} The rescaling $T\to\lambda T$ of a
+  no-scale modulus, which is a symmetry of the two-derivative action
+  broken by instantons; and, in two dimensions, the quasi-homogeneous
+  rescaling of a Landau--Ginzburg superpotential.
+\end{itemize}
+
+With these definitions, the main results are as follows.
+
+\begin{enumerate}
+\item In the large-$N$ limit, where the $k$-instanton moduli space
+  localizes to a single copy of $\AdS_m\times S^n$, the bilocal part of
+  the level-one Yangian charge has vanishing matrix elements between
+  permutation-symmetric multi-instanton states
+  (Lemma~\ref{lem:bilocal}). Harmonic analysis on identical multi-instantons
+  therefore reduces to ordinary harmonic analysis on $\AdS_m\times S^n$.
+\item An orientifold acting antipodally on $S^n$ projects the harmonic
+  analysis onto $\RP^n$, halves the leading Weyl coefficient, and halves the
+  packing fraction of the instanton medium
+  (Proposition~\ref{prop:orientifold}).
+\item The instanton fragmentation functions fall into classes labelled
+  by $(n,\Gamma,\epsilon)$; all of them approach the universal
+  distribution $x^{n/2-1}e^{-x}/\Gamma(n/2)$ and are distinguished only by
+  exponentially small terms (Proposition~\ref{prop:classification}). On
+  $\AdS_{d+1}\times S^{d+1}$ with equal radii the dual operator dimensions
+  are integers, $\Delta_\ell=\ell+d$.
+\item For a modulus with K\"ahler potential $K=-p\log(T+\bar T)$ and an
+  instanton $e^{-2\pi T}$, the product of the axion decay constant and the
+  instanton action is fixed by dilation symmetry,
+  $fS=\sqrt{p/2}\,\Mp$ (Proposition~\ref{prop:fS}). This single relation
+  is the ``Planck-scale check'' that constrains both natural inflation and
+  longitudinal dark energy, with $p=7$ for M-theory on a $G_2$ manifold
+  with one modulus and $p=1$ for the type IIB axio-dilaton.
+\item The same structure, compactified on $T^2$ so that the modular
+  group of the torus becomes the $SL(2,\Z)$ duality of type IIB, reproduces
+  the D-instanton measure $\sqrt{K}\sum_{d|K}d^{-2}$, matching the large-$N$
+  multi-instanton calculus. A Landau--Ginzburg realization of the
+  orientifold supplies a two-dimensional analogue in which every
+  ingredient is exactly computable.
+\end{enumerate}
+
+These results are close in spirit to several works of
+Witten: the $\Z_2$ projection to $\AdS_5\times\RP^5$ in the presence of
+an O3-plane~\cite{Witten:1998xy}, the selection rules for instanton
+contributions in M-theory~\cite{Witten:1996bn}, the phase structure
+of Landau--Ginzburg models~\cite{Witten:1993yc}, and the relation
+between Yangian symmetry and integrability in
+$\mathcal N=4$ Yang--Mills theory~\cite{Dolan:2003uh}. We comment on the
+comparison in Section~\ref{sec:discussion}.
+
+We emphasize what is and is not new. The geometric inputs
+(Section~\ref{sec:moduli} and the $E_{3/2}$ expansion in
+Section~\ref{sec:IIB}) are standard and are reviewed with references. The
+packaging into a single harmonic-analysis framework, the bilocal Yangian
+lemma, the classification of fragmentation functions, and the
+dilation-invariant form of the axion bound are, to our knowledge,
+presented here in this form for the first time, although each has close
+antecedents in the literature that we cite.
+
+%=====================================================================
+\section{The instanton and its moduli space}
+\label{sec:moduli}
+%=====================================================================
+
+\subsection{Collective coordinates}
+
+The charge-one $SU(2)$ instanton in regular gauge is
+\begin{equation}
+  A_\mu(x)=\frac{(x-x_0)^\nu\,\bar\sigma_{\mu\nu}}{(x-x_0)^2+\rho^2}\,,
+  \qquad
+  S_{\rm inst}=\frac{8\pi^2}{g^2}\,,
+  \label{eq:BPST}
+\end{equation}
+where $\bar\sigma_{\mu\nu}$ are the anti-self-dual 't~Hooft symbols
+written as $\mathfrak{su}(2)$-valued matrices. Embedded in $SU(N)$, the
+charge-$k$ moduli space has real dimension $4kN$, as follows from the
+ADHM construction~\cite{Atiyah:1978ri}. For $k=1$ the moduli are the
+position $x_0^\mu\in\R^4$, the size $\rho>0$, and $4N-5$ global gauge
+orientations.
+
+The size and position combine into the upper half-space
+$\Hyp^5=\{(x_0^\mu,\rho)\,|\,\rho>0\}$. Conformal transformations of
+$\R^4$ map instantons to instantons and act on $(x_0,\rho)$ as the
+isometries of
+\begin{equation}
+  \dd s^2_{\Hyp^5}=L^2\,\frac{\dd\rho^2+\dd x_0^\mu\dd x_0^\mu}{\rho^2}\,,
+  \qquad
+  \sqrt{g}\,\dd^4x_0\,\dd\rho=L^5\,\frac{\dd^4x_0\,\dd\rho}{\rho^5}\,.
+  \label{eq:H5}
+\end{equation}
+In a theory with vanishing one-loop $\beta$-function the instanton
+measure must be conformally invariant, and indeed the bosonic part of
+the $\mathcal N=4$ one-instanton measure on $(x_0,\rho)$ is proportional
+to $\dd^4x_0\,\dd\rho/\rho^5$, the invariant volume form
+in~\eqref{eq:H5}. In a general theory with one-loop coefficient $b_0$
+the measure is instead $\dd^4x_0\,\dd\rho\,\rho^{b_0-5}$~\cite{tHooft:1976snw},
+and the $\Hyp^5$ symmetry is broken by the running coupling.
+
+\subsection{\texorpdfstring{Large $N$ and $\AdS_5\times S^5$}{Large N and AdS5 x S5}}
+
+In $\mathcal N=4$ $SU(N)$ Yang--Mills theory, the fermion zero modes
+beyond the sixteen protected by superconformal symmetry are lifted by a
+quartic interaction. Introducing
+an auxiliary six-vector $\chi^a$ to bilinearize this interaction and
+integrating out the lifted modes, Dorey, Hollowood, Khoze, Mattis and
+Vandoren showed~\cite{Dorey:1999pd} that at large $N$ the integral over
+$|\chi|$ and over the gauge orientations is dominated by a saddle point,
+and the remaining collective coordinates are
+\begin{equation}
+  (x_0^\mu,\rho,\hat\chi^a)\in \AdS_5\times S^5\,,
+  \qquad \hat\chi^a\hat\chi^a=1,
+  \label{eq:AdS5S5}
+\end{equation}
+together with sixteen Grassmann coordinates. For charge $k$, the $k$
+instantons sit at a common point of $\AdS_5\times S^5$ at leading order
+in $1/N$, and the relative moduli are governed by the matrix integral of
+ten-dimensional $\mathcal N=1$ Yang--Mills theory reduced to zero
+dimensions. The dependence of the resulting measure on the instanton
+number is through the factor
+\begin{equation}
+  k^{1/2}\sum_{d|k}\frac{1}{d^2}\;e^{2\pi i k\tau},
+  \label{eq:DHKMVmeasure}
+\end{equation}
+where $\tau=\theta/2\pi+4\pi i/g^2$. This is the structure we shall
+reproduce from the type IIB side in Section~\ref{sec:IIB}.
+
+\subsection{\texorpdfstring{General $\AdS_m\times S^n$}{General AdSm x Sn}}
+
+The same logic applies whenever a conformal theory in $d$ dimensions has
+point-like Euclidean objects characterized by a position, a scale, and a
+point on an internal sphere: the bosonic moduli space is
+$\Hyp^{m}\times S^n$ with $m=d+1$, and conformal invariance fixes the
+measure to be the product of invariant volume forms. We write
+\begin{equation}
+  \mathcal M_1=\Hyp^m\times S^n,\qquad
+  \dd\mu_1=\frac{\dd^d x_0\,\dd\rho}{\rho^{d+1}}\,\dd\Omega_n\,,
+  \label{eq:M1}
+\end{equation}
+setting $L=R=1$ unless stated otherwise. The isometry algebra is
+$\mathfrak g_0=\mathfrak{so}(m,1)\oplus\mathfrak{so}(n+1)$, which, in the
+supersymmetric cases, is the bosonic subalgebra of the relevant
+superconformal algebra (for example $\mathfrak{psu}(2,2|4)$ when
+$(m,n)=(5,5)$).
+
+%=====================================================================
+\section{Yangian symmetric harmonic analysis}
+\label{sec:yangian}
+%=====================================================================
+
+\subsection{\texorpdfstring{Harmonic analysis on $\Hyp^m$}{Harmonic analysis on Hm}}
+
+Write $\varrho=(m-1)/2$. The spectrum of the Laplacian on
+$L^2(\Hyp^m)$ is purely continuous,
+\begin{equation}
+  -\nabla^2_{\Hyp^m}\,\phi_\nu=(\varrho^2+\nu^2)\,\phi_\nu,\qquad \nu\ge0,
+  \label{eq:Hspec}
+\end{equation}
+and corresponds to the principal series of $SO(m,1)$, with conformal
+weight $\Delta=\varrho+i\nu$ in the holographic language. The Plancherel
+measure is given by the Harish-Chandra $c$-function~\cite{Helgason:1984},
+\begin{equation}
+  \dd\mu_{\rm Pl}(\nu)\propto |c(\nu)|^{-2}\dd\nu,
+  \qquad
+  |c(\nu)|^{-2}\propto
+  \left|\frac{\Gamma(i\nu+\varrho)}{\Gamma(i\nu)}\right|^2 .
+  \label{eq:plancherel}
+\end{equation}
+For odd $m$ the right-hand side is a polynomial: $\nu^2$ for $m=3$ and
+$\nu^2(\nu^2+1)$ for $m=5$. Normalizable bulk fields of mass $M$ instead
+correspond to discrete real weights,
+\begin{equation}
+  \Delta(\Delta-d)=M^2L^2,\qquad
+  \Delta_\pm=\frac d2\pm\sqrt{\frac{d^2}{4}+M^2L^2}\,,
+  \label{eq:massdim}
+\end{equation}
+the standard dictionary of~\cite{Gubser:1998bc,Witten:1998qj}.
+
+\subsection{\texorpdfstring{Harmonic analysis on $S^n$}{Harmonic analysis on Sn}}
+
+The space $\mathcal H_\ell$ of degree-$\ell$ spherical harmonics on
+$S^n$ is the irreducible $\mathfrak{so}(n+1)$ representation with highest
+weight $(\ell,0,\dots,0)$, with
+\begin{equation}
+  -\nabla^2_{S^n}Y_\ell=\lambda_\ell Y_\ell,\qquad
+  \lambda_\ell=\ell(\ell+n-1),\qquad
+  h_\ell\equiv\dim\mathcal H_\ell=\frac{(2\ell+n-1)\,(\ell+n-2)!}{\ell!\,(n-1)!}\,.
+  \label{eq:Sspec}
+\end{equation}
+For example $h_\ell=2\ell+1$ for $n=2$, $h_\ell=(\ell+1)^2$ for $n=3$, and
+$h_1=6$ for $n=5$. A degree-$\ell$ harmonic is the restriction of a
+homogeneous harmonic polynomial on $\R^{n+1}$ and hence has parity
+$(-1)^\ell$ under the antipodal map $\hat\chi\to-\hat\chi$. For large
+$\ell$, $h_\ell\simeq 2\ell^{n-1}/(n-1)!$.
+
+\subsection{The Yangian and its bilocal generators}
+
+Let $\mathfrak g$ be a simple Lie (super)algebra with structure
+constants $f^{ab}{}_c$ and generators $J^a$. The Yangian
+$Y(\mathfrak g)$~\cite{Drinfeld:1985rx} is generated by $J^a$ and
+level-one generators $\hat J^a$ subject to
+\begin{equation}
+  [J^a,J^b]=f^{ab}{}_cJ^c,\qquad
+  [J^a,\hat J^b]=f^{ab}{}_c\hat J^c,
+\end{equation}
+together with the Serre relations, and has the coproduct
+\begin{equation}
+  \Delta(\hat J^a)=\hat J^a\otimes1+1\otimes\hat J^a
+  +\tfrac12 f^a{}_{bc}\,J^b\otimes J^c .
+  \label{eq:coproduct}
+\end{equation}
+On the $k$-fold product $\mathcal M_1^{\,k}$ of single-instanton moduli
+spaces, $J^a=\sum_i J^a_i$ acts by Killing vectors and the iterated
+coproduct gives
+\begin{equation}
+  \hat J^a=\sum_{i=1}^k \hat J^a_i+\hat J^a_{\rm bl},\qquad
+  \hat J^a_{\rm bl}=\frac12 f^a{}_{bc}\sum_{1\le i<j\le k}J^b_iJ^c_j\,.
+  \label{eq:bilocal}
+\end{equation}
+In planar $\mathcal N=4$ Yang--Mills theory the bilocal form of the
+level-one generators is familiar from the dilatation operator and from
+scattering amplitudes~\cite{Dolan:2003uh,Drummond:2009fd}. We now
+define the analysis used in this paper.
+
+\begin{definition}
+  \emph{Yangian symmetric harmonic analysis} on $\mathcal M_1^{\,k}$ is the
+  decomposition of $L^2(\mathcal M_1^{\,k})$ into irreducible
+  $\mathfrak g$-modules, refined by the matrix elements of the level-one
+  generators~\eqref{eq:bilocal} within each isotypic component.
+\end{definition}
+
+For identical instantons the physical wavefunctions on
+$\mathcal M_1^{\,k}$ are symmetric under the permutation group $S_k$
+(after accounting for Grassmann statistics of the superpartners, which
+we suppress). The following lemma is the key structural statement.
+
+\begin{lemma}[Bilocal cancellation]
+  \label{lem:bilocal}
+  Let $P_{\rm sym}$ be the projector onto $S_k$-symmetric functions on
+  $\mathcal M_1^{\,k}$. Then $P_{\rm sym}\,\hat J^a_{\rm bl}\,P_{\rm sym}=0$.
+\end{lemma}
+
+\begin{proof}
+  Write $O^a_{ij}=f^a{}_{bc}J^b_iJ^c_j$ for $i\neq j$. Since $J_i$ and
+  $J_j$ act on different factors they commute, so
+  $O^a_{ij}=f^a{}_{bc}J^c_jJ^b_i=-f^a{}_{cb}J^c_jJ^b_i=-O^a_{ji}$. A
+  permutation $\pi$, acting as a unitary $U_\pi$, satisfies
+  $U_\pi O^a_{ij}U_\pi^{-1}=O^a_{\pi(i)\pi(j)}$, and
+  $P_{\rm sym}U_\pi=U_\pi P_{\rm sym}=P_{\rm sym}$. Averaging over $S_k$,
+  \begin{equation*}
+    P_{\rm sym}\hat J^a_{\rm bl}P_{\rm sym}
+    =\frac{1}{2\,k!}\sum_{\pi\in S_k}\sum_{i<j}
+      P_{\rm sym}\,O^a_{\pi(i)\pi(j)}\,P_{\rm sym}.
+  \end{equation*}
+  For a fixed pair $a'<b'$, the number of $(\pi,i<j)$ with
+  $(\pi(i),\pi(j))=(a',b')$ equals the number with
+  $(\pi(i),\pi(j))=(b',a')$ (compose with the transposition $(a'b')$).
+  By antisymmetry the two sets of terms cancel.
+\end{proof}
+
+\begin{corollary}
+  \label{cor:reduction}
+  On permutation-symmetric multi-instanton states, the level-one
+  charges act as $\sum_i\hat J^a_i$ up to terms mapping out of the
+  symmetric subspace. In particular, if the $k$ instantons are localized
+  at a common point of $\mathcal M_1$, as at large
+  $N$~\cite{Dorey:1999pd}, Yangian symmetric harmonic analysis on the
+  symmetric sector reduces to $\mathfrak g$-harmonic analysis on a single
+  copy of $\AdS_m\times S^n$, with the spectrum~\eqref{eq:Hspec}
+  and~\eqref{eq:Sspec}.
+\end{corollary}
+
+The corollary is the harmonic-analysis counterpart of the statement
+that, at large $N$, the multi-instanton moduli space ``is'' a single
+$\AdS_5\times S^5$. Nontrivial Yangian structure appears only in the
+non-symmetric (relative) sector, i.e.\ in the zero-dimensional matrix
+model of the relative moduli, whose analysis we leave open.
+
+%=====================================================================
+\section{Orientifold planes in the instanton medium}
+\label{sec:orientifold}
+%=====================================================================
+
+\subsection{The dilute medium}
+
+Consider a gas of charge-one instantons in a conformal theory with the
+measure~\eqref{eq:M1}. Integrating over the internal sphere, the density
+per unit volume of $\R^d$ and per unit size is
+$\dd n=C\,e^{-S_{\rm inst}}\,\dd\rho/\rho^{d+1}$, with $C$ a constant that
+includes the $S^n$ volume. Assigning each instanton the volume of a
+$d$-ball of radius $\rho$, $v_d\rho^d$ with $v_d=\pi^{d/2}/\Gamma(d/2+1)$,
+the packing fraction of the medium is
+\begin{equation}
+  \eta=\int v_d\rho^d\,\dd n=v_d\,C\,e^{-S_{\rm inst}}\,
+  \log\frac{\rho_{\rm IR}}{\rho_{\rm UV}}\,.
+  \label{eq:packing}
+\end{equation}
+For $d=4$, $v_4=\pi^2/2$. The logarithm is a direct consequence of the
+scale invariance of the measure: in a conformal theory the medium has
+equal weight in every octave of size, and it is dilute precisely when
+$\eta\ll1$. Since $S_{\rm inst}=8\pi^2/g^2$, this is the familiar
+statement that the dilute-gas approximation holds at weak coupling over
+a range of scales that is exponentially large in $1/g^2$.
+
+\subsection{The orientifold projection}
+
+An O3-plane in type IIB string theory, placed at the location of the
+D3-branes, acts on the transverse $\R^6$ by $\vec y\to-\vec y$ and hence on
+the $S^5$ of the near-horizon geometry by the antipodal map; the
+resulting background is $\AdS_5\times\RP^5$~\cite{Witten:1998xy}. In the
+instanton moduli space, the $S^5$ factor of~\eqref{eq:AdS5S5} is the
+direction of the auxiliary vector $\hat\chi$, which transforms as a
+vector of the $SO(6)$ $R$-symmetry; the orientifold acts on it in the
+same way. For general $(m,n)$ we define the orientifold projection of the
+moduli space to be
+\begin{equation}
+  \mathcal M_1\;\longrightarrow\;\mathcal M_1^{O}=\Hyp^m\times\RP^n,\qquad
+  \RP^n=S^n/\{\hat\chi\sim-\hat\chi\}.
+\end{equation}
+Functions on $\mathcal M_1^O$ come in two sectors: $\epsilon=+$, even under
+the antipodal map (functions on $\RP^n$), and $\epsilon=-$, odd under it
+(sections of the nontrivial flat real line bundle on $\RP^n$, which arise
+when the orientifold action is accompanied by a sign on the relevant
+field).
+
+\begin{proposition}
+  \label{prop:orientifold}
+  Under the orientifold projection:
+  \begin{enumerate}
+  \item[(i)] the $\epsilon=+$ sector contains exactly the harmonics with
+    $\ell$ even and the $\epsilon=-$ sector those with $\ell$ odd;
+  \item[(ii)] for either sector, the heat trace
+    $Z_\epsilon(t)=\sum_{\ell\,:\,(-1)^\ell=\epsilon}h_\ell e^{-t\lambda_\ell}$
+    satisfies $Z_\epsilon(t)=\tfrac12 Z(t)\,(1+O(e^{-\pi^2/4t}))$ as
+    $t\to0$, where $Z(t)=\sum_\ell h_\ell e^{-t\lambda_\ell}$;
+  \item[(iii)] with the remaining collective-coordinate measure held
+    fixed, the packing fraction~\eqref{eq:packing} of the medium is halved,
+    $\eta^{O}=\eta/2$.
+  \end{enumerate}
+\end{proposition}
+
+\begin{proof}
+  (i) follows from the parity $(-1)^\ell$ of $\mathcal H_\ell$. For (ii),
+  $Z_\pm(t)=\tfrac12\bigl(Z(t)\pm\tr_{L^2(S^n)}(A\,e^{t\nabla^2})\bigr)$
+  with $A$ the antipodal map. The twisted trace equals
+  $\int_{S^n}K_t(\hat\chi,-\hat\chi)\,\dd\Omega$, where $K_t$ is the heat
+  kernel; since antipodal points are at geodesic distance $\pi$, this is
+  $O(t^{-n/2}e^{-\pi^2/4t})$ (with power-law prefactors that do not
+  affect the exponential suppression), whereas $Z(t)\sim t^{-n/2}$.
+  (iii) The $S^n$ integral in $C$ is replaced by an $\RP^n$ integral, and
+  $\Vol(\RP^n)=\tfrac12\Vol(S^n)$.
+\end{proof}
+
+The hypothesis in (iii) is natural in the D-brane construction, where
+the orientifold acts only on the directions transverse to the D3-branes,
+but it should be checked against the explicit $Sp(N)$ and $SO(N)$ ADHM
+measures; we treat it as an assumption. Granting it, the orientifold
+enlarges the dilute window by a factor of two in the logarithm.
+
+\paragraph{Example: $n=3$.} Here $h_\ell=(\ell+1)^2$ and
+$\lambda_\ell=(\ell+1)^2-1$. Writing $j=\ell+1$ and
+$\Theta(t)=\sum_{j\ge1}j^2e^{-tj^2}$, we have $Z(t)=e^{t}\Theta(t)$ and,
+by Poisson resummation,
+$\Theta(t)=\frac{\sqrt\pi}{4}t^{-3/2}+O(t^{-5/2}e^{-\pi^2/t})$. The
+$\epsilon=+$ sector keeps odd $j$:
+$Z_+(t)=e^{t}\bigl(\Theta(t)-4\Theta(4t)\bigr)$, and since
+$4\Theta(4t)\simeq\tfrac12\Theta(t)$ we recover $Z_+\simeq\tfrac12Z$,
+consistently with $\Vol(S^3)/(4\pi t)^{3/2}=\frac{\sqrt\pi}{4}t^{-3/2}$.
+
+%=====================================================================
+\section{\texorpdfstring{Fragmentation functions and the $\AdS_m/S^n$ correspondence}{Fragmentation functions and the AdSm/Sn correspondence}}
+\label{sec:fragmentation}
+%=====================================================================
+
+\subsection{Definition}
+
+A point-like instanton sits at a point $\hat\chi_0$ of the internal
+sphere. To resolve how its weight is distributed over KK harmonics we
+smear it with the heat kernel at time $t$, which in the models of
+Section~\ref{sec:cosmo} is identified with $t=\rho^2/R^2$, the square of
+the instanton size in units of the sphere radius. By the addition theorem,
+\begin{equation}
+  K_t(\hat\chi_0,\hat\chi_0)=\frac{1}{\Vol(S^n)}\sum_{\ell\ge0}h_\ell\,
+  e^{-t\lambda_\ell}=\frac{Z(t)}{\Vol(S^n)}\,.
+\end{equation}
+
+\begin{definition}
+  The \emph{instanton fragmentation function} on $S^n/\Gamma$, in sector
+  $\epsilon$, is the probability distribution over harmonic levels
+  \begin{equation}
+    f_\ell(t)=\frac{h_\ell\,e^{-t\lambda_\ell}}{Z_{\Gamma,\epsilon}(t)}\,,
+    \qquad \sum_\ell f_\ell(t)=1,
+    \label{eq:frag}
+  \end{equation}
+  where the sum and $Z_{\Gamma,\epsilon}$ run over the levels allowed by
+  $(\Gamma,\epsilon)$, with $\Gamma\in\{1,\Z_2\}$ and $\epsilon=\pm$ for
+  $\Gamma=\Z_2$. Its continuum version is the distribution
+  $D(x)$ of $x=t\lambda_\ell$ as $t\to0$.
+\end{definition}
+
+The normalization $\sum_\ell f_\ell=1$ plays the role of the momentum
+sum rule of QCD fragmentation functions~\cite{Collins:1981uw}, and the
+variable $x$, the fraction of the smearing scale carried by the
+harmonic, plays the role of the momentum fraction $z$.
+
+\subsection{Classification}
+
+\begin{proposition}[Classification]
+  \label{prop:classification}
+  For every $n\ge2$ and every allowed $(\Gamma,\epsilon)$:
+  \begin{enumerate}
+  \item[(i)] as $t\to0$, the distribution of $x=t\lambda_\ell$ under
+    $f_\ell(t)$ converges to the Gamma distribution
+    \begin{equation}
+      D_n(x)=\frac{x^{n/2-1}e^{-x}}{\Gamma(n/2)}\,,\qquad
+      \int_0^\infty x^{j-1}D_n(x)\,\dd x=\frac{\Gamma(j-1+n/2)}{\Gamma(n/2)}\,,
+      \label{eq:gamma}
+    \end{equation}
+    independently of $(\Gamma,\epsilon)$;
+  \item[(ii)] the heat traces satisfy
+    \begin{equation}
+      Z_{\Gamma,\epsilon}(t)=\frac{\Vol(S^n/\Gamma)}{(4\pi t)^{n/2}}
+      \left(1+\frac{n(n-1)}{6}\,t+O(t^2)\right),
+      \label{eq:weyl}
+    \end{equation}
+    up to exponentially small terms;
+  \item[(iii)] the mean level is
+    $\langle\lambda\rangle=-\partial_t\log Z_{\Gamma,\epsilon}
+    =\frac{n}{2t}-\frac{n(n-1)}{6}+O(t)$.
+  \end{enumerate}
+  Distinct classes differ only by terms of order $e^{-\pi^2/4t}$.
+\end{proposition}
+
+\begin{proof}
+  (i) With $h_\ell\simeq2\ell^{n-1}/(n-1)!$, $\lambda_\ell\simeq\ell^2$
+  and level spacing $\delta\ell=1$ (or $2$ in the projected sectors, which
+  changes only the normalization), the density in $\lambda$ is
+  proportional to $\ell^{n-1}\,\dd\ell/\dd\lambda\propto\lambda^{n/2-1}$,
+  and the Boltzmann factor gives $e^{-x}$. (ii) For $\Gamma=1$ the leading
+  term follows from the integral
+  $\int_0^\infty \frac{2\ell^{n-1}}{(n-1)!}e^{-t\ell^2}\dd\ell
+  =\frac{\Gamma(n/2)}{(n-1)!}t^{-n/2}$, which equals
+  $\Vol(S^n)(4\pi t)^{-n/2}$ by the duplication formula
+  $\Gamma(\frac n2)\Gamma(\frac{n+1}2)=2^{1-n}\sqrt\pi\,(n-1)!$. The
+  subleading coefficient is the standard heat-kernel coefficient
+  $\mathcal R/6$ with scalar curvature $\mathcal R=n(n-1)$ of the unit
+  sphere. For $\Gamma=\Z_2$ use Proposition~\ref{prop:orientifold}(ii):
+  the local heat-kernel coefficients are unchanged, and only the volume is
+  halved. (iii) follows by differentiation.
+\end{proof}
+
+As a check, for $n=3$ the example of Section~\ref{sec:orientifold} gives
+$Z=\frac{\sqrt\pi}{4}t^{-3/2}e^{t}$ up to exponentially small terms, so
+that~\eqref{eq:weyl} holds with $1+t+O(t^2)$, in agreement with
+$n(n-1)/6=1$, and $\langle\lambda\rangle=\frac{3}{2t}-1$ exactly to all
+orders in $t$. The universal mean $\langle x\rangle=n/2$ is also the mean
+of~\eqref{eq:gamma}.
+
+\subsection{\texorpdfstring{Translation to $\AdS_m$}{Translation to AdSm}}
+
+A KK harmonic of level $\ell$ on a sphere of radius $R$ is a field of
+mass $M_\ell^2=\lambda_\ell/R^2$ on $\AdS_m$ of radius $L$, dual
+by~\eqref{eq:massdim} to an operator of dimension
+\begin{equation}
+  \Delta_\ell=\frac d2+\sqrt{\frac{d^2}{4}+\frac{L^2}{R^2}\,\ell(\ell+n-1)}\,.
+  \label{eq:Deltaell}
+\end{equation}
+This applies to fields whose mass comes entirely from the internal
+Laplacian, such as the KK tower of the type IIB dilaton on
+$\AdS_5\times S^5$~\cite{Kim:1985ez}.
+
+\begin{proposition}
+  \label{prop:integer}
+  If $n=d+1$ and $L=R$, then $\Delta_\ell=\ell+d$ for all $\ell$.
+\end{proposition}
+
+\begin{proof}
+  $\frac{d^2}{4}+\ell(\ell+d)=(\ell+\frac d2)^2$.
+\end{proof}
+
+This covers $\AdS_5\times S^5$ ($\Delta_\ell=\ell+4$, the dimensions of
+the operators $\tr F^2Z^\ell$ dual to the dilaton tower) and
+$\AdS_3\times S^3$ ($\Delta_\ell=\ell+2$). For $\AdS_4\times S^7$
+($L=R/2$) and $\AdS_7\times S^4$ ($L=2R$) the dimensions~\eqref{eq:Deltaell}
+are not integers for minimally coupled scalars, and the integrality of
+the protected spectrum requires the additional mass terms from flux that
+are absent from our toy fragmentation analysis.
+
+Combining Propositions~\ref{prop:classification} and~\ref{prop:integer},
+the fragmentation function of an instanton on $\AdS_5\times S^5$ is a
+distribution over operator dimensions $\Delta=\ell+4$ with
+$t\,(\Delta-2)^2\to x$ distributed as $D_5(x)$. The orientifold to
+$\AdS_5\times\RP^5$ removes every other dimension. The dual statement is
+that the operator product expansion of the instanton-induced vertex onto
+the dilaton tower is dominated by dimensions
+$\Delta-2\sim\sqrt{5/2t}=\sqrt{5/2}\,R/\rho$; small instantons fragment
+into high-dimension operators. This is qualitatively consistent with
+the absence of jet-like collimation found in strong-coupling studies of
+energy flow in $\mathcal N=4$ theory~\cite{Hofman:2008ar,Hatta:2008tx}:
+the fragmentation is governed by a smooth Gamma distribution rather than
+by a collinear cascade.
+
+%=====================================================================
+\section{Instanton cosmology and dilation symmetry}
+\label{sec:cosmo}
+%=====================================================================
+
+\subsection{A modulus and its instanton}
+
+Consider a four-dimensional $\mathcal N=1$ supergravity with a complex
+modulus $T=s+ia$, $a\sim a+1$, and no-scale K\"ahler potential
+\begin{equation}
+  K=-p\log(T+\bar T).
+  \label{eq:Kahler}
+\end{equation}
+For the overall volume modulus of a type IIB or heterotic
+compactification $p=3$. For M-theory on a $G_2$ manifold with a single
+modulus, $K=-3\log(\Vol_7/\ell_{11}^7)$ with $\Vol_7\propto s^{7/3}$, so
+$p=7$. For the type IIB axio-dilaton, written with $T=-i\tau$, $p=1$. A
+Euclidean brane wrapping the cycle whose volume is $s$ (an M2-brane on an
+associative three-cycle, or a D-instanton for $p=1$) contributes
+\begin{equation}
+  V\supset\Lambda^4\bigl(1-\cos2\pi a\bigr),\qquad
+  \Lambda^4=\mathcal A\,\Mp^4\,e^{-S},\qquad S=2\pi s,
+  \label{eq:Vinst}
+\end{equation}
+with $\mathcal A$ a prefactor that we take to be of order one. We assume
+that $s$ is stabilized by other effects, at a scale above that of the
+axion dynamics.
+
+\subsection{The dilation-invariant bound}
+
+\begin{proposition}
+  \label{prop:fS}
+  For~\eqref{eq:Kahler} and~\eqref{eq:Vinst}, the canonically normalized
+  axion $\phi$ has $V\supset\Lambda^4(1-\cos(\phi/f))$ with
+  \begin{equation}
+    f\,S=\sqrt{\frac p2}\;\Mp\,,
+    \label{eq:fS}
+  \end{equation}
+  independently of $s$. The combination $fS$ is invariant under the
+  dilation $T\to\lambda T$, $\lambda>0$.
+\end{proposition}
+
+\begin{proof}
+  $K_{T\bar T}=p/(T+\bar T)^2=p/4s^2$, so the axion kinetic term is
+  $\Mp^2K_{T\bar T}(\partial a)^2=\frac{p\Mp^2}{4s^2}(\partial a)^2
+  =\frac12(\partial\phi)^2$ with $\phi=\sqrt{p/2}\,\Mp\,a/s$. Then
+  $2\pi a=\phi/f$ with $f=\sqrt{p/2}\,\Mp/(2\pi s)$, and $S=2\pi s$. Under
+  $T\to\lambda T$, $K\to K-p\log\lambda$ is a K\"ahler transformation, so
+  the two-derivative action is invariant, while $f\to f/\lambda$ and
+  $S\to\lambda S$.
+\end{proof}
+
+The relation~\eqref{eq:fS} saturates the axionic weak gravity
+conjecture $fS\lesssim\Mp$~\cite{ArkaniHamed:2006dz} up to the
+factor $\sqrt{p/2}$, and reproduces in a dilation-covariant form the
+observation of~\cite{Banks:2003sx} that controlled instanton expansions
+do not yield super-Planckian decay constants. The dilation symmetry
+is broken by the instanton to the discrete shift $a\to a+1$, but the
+product $fS$ is computed from the two-derivative action and is therefore
+protected.
+
+\subsection{Check of inflation at the Planck scale}
+
+Natural inflation~\cite{Freese:1990rb} with the
+potential~\eqref{eq:Vinst} requires $f\gtrsim5\,\Mp$ to produce a
+viable spectral index (and even then is under pressure from current
+bounds on the tensor-to-scalar ratio). By~\eqref{eq:fS} this requires
+\begin{equation}
+  S\lesssim\frac{1}{5}\sqrt{\frac p2}\approx
+  \begin{cases}
+    0.37 & p=7\ \text{(M-theory on $G_2$)},\\
+    0.24 & p=3,\\
+    0.14 & p=1\ \text{(IIB axio-dilaton)},
+  \end{cases}
+  \label{eq:inflationcheck}
+\end{equation}
+so that the $N$-instanton corrections $e^{-NS}$ are not suppressed and the
+single-cosine potential is not under control. This is the
+\emph{Planck-scale check}: it is a single inequality on the
+dilation-invariant quantity $fS/\Mp$, and it holds for every value of the
+modulus.
+
+\subsection{Longitudinal dark energy}
+
+Now let the axion $\phi$ be the quintessence field, moving along the
+longitudinal ($a$) direction at fixed $s$, with potential
+$\Lambda^4(1+\cos(\phi/f))$ near its maximum~\cite{Frieman:1995pm}.
+Matching $2\Lambda^4$ to the observed dark energy density,
+$\rho_{\rm DE}\approx7\times10^{-121}\,\Mp^4$ (for $H_0\approx67\,{\rm
+km\,s^{-1}Mpc^{-1}}$, $\Omega_\Lambda\approx0.69$ and reduced Planck mass
+$\Mp=2.4\times10^{18}$\,GeV), requires
+\begin{equation}
+  S\approx\log\frac{\Mp^4}{\rho_{\rm DE}}\approx 277
+  \label{eq:SDE}
+\end{equation}
+up to $\log(2\mathcal A)$ corrections. Then~\eqref{eq:fS} gives
+$f\approx6.8\times10^{-3}\Mp$ for $p=7$, and at the top of the potential
+the slow-roll parameter is
+\begin{equation}
+  |\eta_V|=\Mp^2\frac{|V''|}{V}=\frac{\Mp^2}{2f^2}\approx1.1\times10^{4}.
+\end{equation}
+The same dilation-invariant relation that forbids controlled natural
+inflation therefore forces longitudinal dark energy onto a steep
+hilltop, requiring initial conditions tuned to within a factor of order
+$e^{-\sqrt{3|\eta_V|}\,\Delta N}$ over $\Delta N$ $e$-folds. The check of
+inflation at the Planck scale is thus \emph{incorporated} into the
+longitudinal dark energy model: both are governed by~\eqref{eq:fS}, and
+both fail for the same reason. Viable models must either use several
+axions (alignment), move transversally in $s$, or violate the single-modulus
+form~\eqref{eq:Kahler}.
+
+\subsection{Cosmic rays in the early universe}
+
+After inflation, the instanton-induced coupling transfers energy from
+the inflaton to the KK tower on the internal space. If the internal space
+contains a round $S^n$ factor and the relevant instanton has size $\rho$,
+the vertex is the smeared source of Section~\ref{sec:fragmentation}, and
+the branching fraction into level $\ell$ is $f_\ell(t)$ with
+$t=\rho^2/R^2$, cut off kinematically at
+$\lambda_\ell\le(m_\phi R/2)^2$ for pair production by an inflaton of
+mass $m_\phi$. When the cutoff lies well above the peak, the produced
+quanta, which we call primordial cosmic rays, have the universal spectrum
+$D_n(x)$ with mean KK mass $\langle M^2\rangle\simeq n/2\rho^2$. In the
+orientifold background with $\epsilon=+$, only even levels are produced;
+the antipodal parity is then a conserved $\Z_2$ under which the lightest
+odd harmonic is stable, a possible relic whose abundance is fixed by
+subleading, non-instanton couplings.
+
+%=====================================================================
+\section{Landau--Ginzburg models and type IIB}
+\label{sec:IIB}
+%=====================================================================
+
+\subsection{A Landau--Ginzburg model}
+
+Landau--Ginzburg (LG) models provide exactly solvable descriptions of
+string compactifications at special points in moduli space: the LG
+orbifold with $W=\sum_{i=1}^5x_i^5$ is the Gepner point of the quintic,
+and Witten's gauged linear sigma model connects it to the large-volume
+Calabi--Yau phase~\cite{Witten:1993yc}. Type IIB on the quintic is a
+prototype of the class of Planck-scale compactifications referred to in
+the abstract. Here we use a single-field LG model as a laboratory in which
+the instanton, the orientifold and dilation symmetry are all explicit.
+
+Take an $\mathcal N=(2,2)$ LG model with
+\begin{equation}
+  W(X)=\frac{X^{N+1}}{N+1}-X .
+  \label{eq:LG}
+\end{equation}
+The undeformed model $W=X^{N+1}/(N+1)$ flows to the $A_N$ $\mathcal N=2$
+minimal model with $\hat c=(N-1)/(N+1)$; five copies of $N=4$ give
+$\hat c=3$, the Gepner model above. The undeformed superpotential has the
+dilation symmetry $W(\lambda^{1/(N+1)}X)=\lambda W(X)$, broken by the
+linear term. The vacua of~\eqref{eq:LG} are $X_j=\omega^j$,
+$\omega=e^{2\pi i/N}$, with
+\begin{equation}
+  W_j=-\frac{N}{N+1}\,\omega^j,\qquad
+  m_{ij}=|W_i-W_j|=\frac{2N}{N+1}\sin\frac{\pi|i-j|}{N}\,,
+  \label{eq:LGmass}
+\end{equation}
+the second equation being the BPS bound on the mass of a soliton
+interpolating between vacua $i$ and $j$. The critical values form a regular
+$N$-gon, and the solitons are the preimages of straight segments in the
+$W$-plane; in this model there is one BPS soliton for each pair of
+vacua~\cite{Cecotti:1992rm}. Compactifying the spatial direction on a
+circle of length $\beta$, these solitons become the Euclidean instantons
+that mediate tunneling between vacua, with action $m_{ij}\beta$.
+
+\subsection{The Landau--Ginzburg orientifold}
+
+An A-type orientifold of an LG model combines worldsheet parity with an
+antiholomorphic involution $\sigma$ satisfying
+$W(\sigma(X))=\overline{W(X)}$~\cite{Brunner:2003zm}. For~\eqref{eq:LG},
+whose coefficients are real, $\sigma(X)=\bar X$ is allowed; its fixed
+locus, the real axis, is the O-plane. On the vacua $\sigma$ acts as
+$j\to-j\bmod N$. The fixed vacua are $j=0$ and, for even $N$, $j=N/2$;
+the remaining vacua are exchanged in pairs, exactly as the antipodal map
+pairs points of $S^n$ and as the projection of Section~\ref{sec:orientifold}
+pairs harmonics. The instanton between $j$ and $-j$ is mapped to itself
+(with reversed orientation), and its action
+$m_{j,-j}=\frac{2N}{N+1}\sin\frac{2\pi j}{N}$ is the LG analogue of the
+action of an instanton coincident with its orientifold image. The
+quasi-homogeneous dilation commutes with $\sigma$, so the dilation
+symmetry survives the orientifold projection in the undeformed theory.
+
+\subsection{Evidence for type IIB}
+
+We now compactify the four-dimensional discussion on $T^2$. M-theory on a
+torus of complex structure $\tau$ and area $\mathcal V$ is dual to type
+IIB string theory on a circle, with $\tau$ identified with the IIB
+axio-dilaton and the modular group of the torus identified with
+$SL(2,\Z)$ S-duality~\cite{Schwarz:1995dk,Aspinwall:1995fw,Witten:1995ex}.
+This is the compactification of duality: the duality group of type IIB
+is the mapping class group of the M-theory torus, and the dilation
+$\mathcal V\to\lambda\mathcal V$ is the decompactification direction.
+
+The coefficient of the $R^4$ interaction of ten-dimensional type IIB
+string theory, proposed in~\cite{Green:1997tv} and recovered from the
+eleven-dimensional one-loop amplitude on the M-theory
+torus~\cite{Green:1997as}, is proportional to the non-holomorphic
+Eisenstein series
+\begin{equation}
+  E_{3/2}(\tau,\bar\tau)=\sum_{(m,n)\neq(0,0)}\frac{\tau_2^{3/2}}{|m+n\tau|^3}\,.
+  \label{eq:E32}
+\end{equation}
+Poisson resummation over $m$ gives
+\begin{equation}
+  E_{3/2}=2\zeta(3)\tau_2^{3/2}+\frac{2\pi^2}{3}\tau_2^{-1/2}
+  +8\pi\tau_2^{1/2}\sum_{m\neq0}\sum_{n\ge1}\left|\frac mn\right|
+  e^{2\pi imn\tau_1}K_1(2\pi|mn|\tau_2).
+  \label{eq:E32exp}
+\end{equation}
+Using $K_1(z)\simeq\sqrt{\pi/2z}\,e^{-z}$ and collecting the terms with
+$mn=K>0$, the $K$-instanton contribution is
+\begin{equation}
+  8\pi\tau_2^{1/2}\sum_{n|K}\frac{K}{n^2}\,\frac{1}{2\sqrt{K\tau_2}}\,
+  e^{2\pi iK\tau}\bigl(1+O(\tau_2^{-1})\bigr)
+  =4\pi\,K^{1/2}\sum_{d|K}\frac1{d^2}\;e^{2\pi iK\tau}
+  \bigl(1+O(\tau_2^{-1})\bigr),
+  \label{eq:Kinst}
+\end{equation}
+and the terms with $mn=-K$ give the anti-instantons. The measure factor
+$K^{1/2}\sum_{d|K}d^{-2}$ coincides with the large-$N$ multi-instanton
+measure~\eqref{eq:DHKMVmeasure} of the gauge theory, as first observed
+in~\cite{Dorey:1999pd}. In the language of this paper, the matching has
+three ingredients, each of which we have discussed: the moduli space of the
+$K$ coincident instantons is a single $\AdS_5\times S^5$
+(Corollary~\ref{cor:reduction}); the D-instanton action
+$S=2\pi\tau_2$ and the $C_0$ axion obey the dilation-invariant
+relation~\eqref{eq:fS} with $p=1$; and the $SL(2,\Z)$ invariance
+of~\eqref{eq:E32}, manifest from the torus, fixes the relative
+normalization of the perturbative and instanton terms. We regard the
+agreement of these three independent structures, all organized by the
+harmonic analysis of a single instanton, as evidence for the
+non-perturbative consistency of type IIB string theory in the sense of
+$SL(2,\Z)$ duality.
+
+With an O3-plane, S-duality acts on the four variants of the O3-plane
+and maps $Sp(N)$ to $SO(2N+1)$ gauge theory~\cite{Witten:1998xy}. Our
+Proposition~\ref{prop:orientifold} predicts that, with the
+normalization assumption stated there, the large-$N$ instanton moduli
+space is $\AdS_5\times\RP^5$ and that the angular part of the measure is
+halved relative to the oriented case. A direct check against the
+$Sp(N)$ ADHM calculus, and the identification of the corresponding
+modular form, are natural next steps.
+
+%=====================================================================
+\section{Discussion and comparison with Witten}
+\label{sec:discussion}
+%=====================================================================
+
+We have organized a number of questions about a single instanton around
+one theme, the harmonic analysis of its moduli space. Four comparisons
+with work of Witten clarify the scope of the results.
+
+\begin{enumerate}
+\item \emph{Orientifolds and $\AdS_5\times\RP^5$.}
+  Ref.~\cite{Witten:1998xy} identified the near-horizon geometry of D3-branes
+  on an O3-plane and matched discrete torsion with the O3 variants. The
+  $\epsilon=\pm$ sectors of Section~\ref{sec:orientifold} are the
+  harmonic-analysis shadow of this structure: they are the two ways in which
+  a field can be continued across the antipodal identification.
+\item \emph{Instanton selection rules in M-theory.}
+  Ref.~\cite{Witten:1996bn} showed that an M5-brane instanton contributes
+  to the superpotential only if its divisor has arithmetic genus one, a
+  topological condition independent of moduli. Our relation~\eqref{eq:fS}
+  is a different but analogous statement: a moduli-independent constraint
+  on instanton effects, fixed by a symmetry of the two-derivative action.
+\item \emph{Landau--Ginzburg phases.} Ref.~\cite{Witten:1993yc}
+  placed LG models and Calabi--Yau sigma models in a single family. The LG
+  orientifold of Section~\ref{sec:IIB} is a solvable instance in which the
+  instanton actions~\eqref{eq:LGmass} and their orientifold images are
+  explicit.
+\item \emph{Yangian symmetry.} Ref.~\cite{Dolan:2003uh} related the
+  Yangian of planar $\mathcal N=4$ theory to the nonlocal charges of the
+  string worldsheet. Lemma~\ref{lem:bilocal} explains why this structure
+  is invisible in the symmetric sector of the large-$N$ instanton
+  measure and must be sought in the relative moduli.
+\end{enumerate}
+
+Several assumptions should be relaxed in future work. The halving of
+the instanton-medium packing fraction relies on a normalization
+assumption for $Sp(N)$ and $SO(N)$ instantons. The fragmentation
+functions were computed for minimally coupled scalars; including flux
+contributions to KK masses would modify~\eqref{eq:Deltaell} for
+$\AdS_4\times S^7$ and $\AdS_7\times S^4$ without changing the
+classification of Proposition~\ref{prop:classification}, which depends
+only on the internal Laplacian. Finally, the cosmological analysis
+assumed a single modulus with a no-scale K\"ahler potential;
+multi-axion alignment and transverse trajectories evade the
+Planck-scale check and deserve a separate treatment in the same
+dilation-covariant language.
+
+\section*{Acknowledgments}
+We thank colleagues for discussions on instanton calculus and holography.
+
+%=====================================================================
+\begin{thebibliography}{99}
+\small
+
+\bibitem{Belavin:1975fg}
+A.~A. Belavin, A.~M. Polyakov, A.~S. Schwartz and Yu.~S. Tyupkin,
+``Pseudoparticle solutions of the Yang--Mills equations,''
+Phys.\ Lett.\ B \textbf{59} (1975) 85.
+
+\bibitem{tHooft:1976snw}
+G.~'t~Hooft,
+``Computation of the quantum effects due to a four-dimensional
+pseudoparticle,''
+Phys.\ Rev.\ D \textbf{14} (1976) 3432.
+
+\bibitem{Atiyah:1978ri}
+M.~F. Atiyah, N.~J. Hitchin, V.~G. Drinfeld and Yu.~I. Manin,
+``Construction of instantons,''
+Phys.\ Lett.\ A \textbf{65} (1978) 185.
+
+\bibitem{Maldacena:1997re}
+J.~M. Maldacena,
+``The large $N$ limit of superconformal field theories and supergravity,''
+Adv.\ Theor.\ Math.\ Phys.\ \textbf{2} (1998) 231,
+[hep-th/9711200].
+
+\bibitem{Gubser:1998bc}
+S.~S. Gubser, I.~R. Klebanov and A.~M. Polyakov,
+``Gauge theory correlators from non-critical string theory,''
+Phys.\ Lett.\ B \textbf{428} (1998) 105,
+[hep-th/9802109].
+
+\bibitem{Witten:1998qj}
+E.~Witten,
+``Anti de Sitter space and holography,''
+Adv.\ Theor.\ Math.\ Phys.\ \textbf{2} (1998) 253,
+[hep-th/9802150].
+
+\bibitem{Witten:1998xy}
+E.~Witten,
+``Baryons and branes in anti de Sitter space,''
+JHEP \textbf{07} (1998) 006,
+[hep-th/9805112].
+
+\bibitem{Dorey:1999pd}
+N.~Dorey, T.~J. Hollowood, V.~V. Khoze, M.~P. Mattis and S.~Vandoren,
+``Multi-instanton calculus and the AdS/CFT correspondence in
+$\mathcal N=4$ superconformal field theory,''
+Nucl.\ Phys.\ B \textbf{552} (1999) 88,
+[hep-th/9901128].
+
+\bibitem{Green:1997tv}
+M.~B. Green and M.~Gutperle,
+``Effects of D-instantons,''
+Nucl.\ Phys.\ B \textbf{498} (1997) 195,
+[hep-th/9701093].
+
+\bibitem{Green:1997as}
+M.~B. Green, M.~Gutperle and P.~Vanhove,
+``One loop in eleven dimensions,''
+Phys.\ Lett.\ B \textbf{409} (1997) 177,
+[hep-th/9706175].
+
+\bibitem{Drinfeld:1985rx}
+V.~G. Drinfeld,
+``Hopf algebras and the quantum Yang--Baxter equation,''
+Sov.\ Math.\ Dokl.\ \textbf{32} (1985) 254.
+
+\bibitem{Dolan:2003uh}
+L.~Dolan, C.~R. Nappi and E.~Witten,
+``A relation between approaches to integrability in superconformal
+Yang--Mills theory,''
+JHEP \textbf{10} (2003) 017,
+[hep-th/0308089].
+
+\bibitem{Drummond:2009fd}
+J.~M. Drummond, J.~M. Henn and J.~Plefka,
+``Yangian symmetry of scattering amplitudes in $\mathcal N=4$ super
+Yang--Mills theory,''
+JHEP \textbf{05} (2009) 046,
+[arXiv:0902.2987].
+
+\bibitem{Helgason:1984}
+S.~Helgason,
+\emph{Groups and Geometric Analysis},
+Academic Press, Orlando (1984).
+
+\bibitem{Collins:1981uw}
+J.~C. Collins and D.~E. Soper,
+``Parton distribution and decay functions,''
+Nucl.\ Phys.\ B \textbf{194} (1982) 445.
+
+\bibitem{Kim:1985ez}
+H.~J. Kim, L.~J. Romans and P.~van Nieuwenhuizen,
+``The mass spectrum of chiral $N=2$ $D=10$ supergravity on $S^5$,''
+Phys.\ Rev.\ D \textbf{32} (1985) 389.
+
+\bibitem{Hofman:2008ar}
+D.~M. Hofman and J.~M. Maldacena,
+``Conformal collider physics: energy and charge correlations,''
+JHEP \textbf{05} (2008) 012,
+[arXiv:0803.1467].
+
+\bibitem{Hatta:2008tx}
+Y.~Hatta, E.~Iancu and A.~H. Mueller,
+``Jet evolution from weak to strong coupling,''
+JHEP \textbf{05} (2008) 037,
+[arXiv:0803.2481].
+
+\bibitem{ArkaniHamed:2006dz}
+N.~Arkani-Hamed, L.~Motl, A.~Nicolis and C.~Vafa,
+``The string landscape, black holes and gravity as the weakest force,''
+JHEP \textbf{06} (2007) 060,
+[hep-th/0601001].
+
+\bibitem{Banks:2003sx}
+T.~Banks, M.~Dine, P.~J. Fox and E.~Gorbatov,
+``On the possibility of large axion decay constants,''
+JCAP \textbf{06} (2003) 001,
+[hep-th/0303252].
+
+\bibitem{Freese:1990rb}
+K.~Freese, J.~A. Frieman and A.~V. Olinto,
+``Natural inflation with pseudo Nambu--Goldstone bosons,''
+Phys.\ Rev.\ Lett.\ \textbf{65} (1990) 3233.
+
+\bibitem{Frieman:1995pm}
+J.~A. Frieman, C.~T. Hill, A.~Stebbins and I.~Waga,
+``Cosmology with ultralight pseudo Nambu--Goldstone bosons,''
+Phys.\ Rev.\ Lett.\ \textbf{75} (1995) 2077,
+[astro-ph/9505060].
+
+\bibitem{Witten:1993yc}
+E.~Witten,
+``Phases of $N=2$ theories in two dimensions,''
+Nucl.\ Phys.\ B \textbf{403} (1993) 159,
+[hep-th/9301042].
+
+\bibitem{Cecotti:1992rm}
+S.~Cecotti and C.~Vafa,
+``On classification of $N=2$ supersymmetric theories,''
+Commun.\ Math.\ Phys.\ \textbf{158} (1993) 569,
+[hep-th/9211097].
+
+\bibitem{Brunner:2003zm}
+I.~Brunner and K.~Hori,
+``Orientifolds and mirror symmetry,''
+JHEP \textbf{11} (2004) 005,
+[hep-th/0303135].
+
+\bibitem{Schwarz:1995dk}
+J.~H. Schwarz,
+``An $SL(2,\mathbb Z)$ multiplet of type IIB superstrings,''
+Phys.\ Lett.\ B \textbf{360} (1995) 13,
+[hep-th/9508143].
+
+\bibitem{Aspinwall:1995fw}
+P.~S. Aspinwall,
+``Some relationships between dualities in string theory,''
+Nucl.\ Phys.\ Proc.\ Suppl.\ \textbf{46} (1996) 30,
+[hep-th/9508154].
+
+\bibitem{Witten:1995ex}
+E.~Witten,
+``String theory dynamics in various dimensions,''
+Nucl.\ Phys.\ B \textbf{443} (1995) 85,
+[hep-th/9503124].
+
+\bibitem{Witten:1996bn}
+E.~Witten,
+``Non-perturbative superpotentials in string theory,''
+Nucl.\ Phys.\ B \textbf{474} (1996) 343,
+[hep-th/9604030].
+
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,7 @@
+\contentsline {section}{\numberline {1}Introduction and Summary of Results}{1}{section.1}%
+\contentsline {section}{\numberline {2}Yangian Symmetric Harmonic Analysis of Interstellar Orientifold Planes}{2}{section.2}%
+\contentsline {section}{\numberline {3}Classifying Fragmentation Functions and the $AdS_m/S^n$ Correspondence}{3}{section.3}%
+\contentsline {section}{\numberline {4}Cosmic Rays, Planck-Scale Inflation, and Longitudinal Dark Energy in M-Theory}{4}{section.4}%
+\contentsline {section}{\numberline {5}Landau-Ginzburg Planck Models and Evidence for Type IIB}{4}{section.5}%
+\contentsline {section}{\numberline {6}Comparison with Work Done by Witten}{5}{section.6}%
+\contentsline {section}{\numberline {7}Conclusions}{6}{section.7}%

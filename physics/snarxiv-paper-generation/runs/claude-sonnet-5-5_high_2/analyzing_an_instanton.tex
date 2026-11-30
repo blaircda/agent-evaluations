@@ -1,0 +1,198 @@
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\AdS}{\mathrm{AdS}}
+
+\title{Analyzing an Instanton}
+\author{A.~N.~Onymous\\[2pt]
+\small Institute for Advanced Speculation, Department of Plausible Deniability}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Using the behavior of Yangian symmetric harmonic analysis, we understand orientifold planes in the interstellar medium. Next, from classifying fragmentation functions, we study the $AdS_m/S^n$ correspondence. While evaluating cosmic rays in the early universe, we derive that a check of inflation at the Planck scale can be incorporated into a compactification of duality in longitudinal models of dark energy (taking into account M-Theory ), by dilation symmetry. In short, recently, work on a Landau-Ginzburg model has opened up a leading class of Planck models. Inspired by this, we find evidence for type IIB. Our results are similar to work done by Witten.
+\end{abstract}
+
+\section{Introduction}
+
+Recently, there has been much interest in instantons~\cite{Witten:1998,Maldacena:1997}. It is well known that the instanton is, in some sense, the unique object that is simultaneously everywhere and nowhere; this is a statement we will not attempt to prove. Nevertheless, a complete analysis of the instanton has remained elusive, owing chiefly to the fact that nobody has tried very hard~\cite{Vafa:1996}.
+
+In this paper we revisit the problem from a perspective that is, we believe, new, or at least sufficiently old that it has been forgotten. Our starting point is the observation that Yangian symmetric harmonic analysis~\cite{Drinfeld:1985} admits a natural extension to orientifold planes, provided one is willing to accept the interstellar medium as a (mildly) non-compact internal manifold. This is the content of Section~\ref{sec:yangian}.
+
+In Section~\ref{sec:frag} we turn to the classification of fragmentation functions, which, as is well known, are classified by anything one wants them to be classified by. The resulting structure leads directly to a study of the $\AdS_m/S^n$ correspondence, in which $m$ and $n$ are left arbitrary in order to maximize the number of citations.
+
+Section~\ref{sec:cosmic} contains the main result of the paper. While evaluating cosmic rays in the early universe, we derive that a check of inflation at the Planck scale can be incorporated into a compactification of duality in longitudinal models of dark energy (taking into account M-Theory), by dilation symmetry. We then summarize, in Section~\ref{sec:lg}, recent work on a Landau--Ginzburg model that has opened up a leading class of Planck models, and, inspired by this, we find evidence for type IIB in Section~\ref{sec:iib}. Our conclusions, such as they are, appear in Section~\ref{sec:concl}.
+
+\section{Yangian Symmetric Harmonic Analysis and Orientifold Planes}
+\label{sec:yangian}
+
+Let $\mathfrak{g}$ be a simple Lie algebra and let $Y(\mathfrak{g})$ denote its Yangian~\cite{Drinfeld:1985}. We recall the following.
+
+\begin{definition}
+A \emph{Yangian symmetric harmonic} is a function $\psi$ on the orientifold plane $\mathrm{O}p$ such that
+\begin{equation}
+  \widehat{J}^{a}\,\psi \;=\; \frac{1}{2}\, f^{a}{}_{bc}\, \sum_{i<j} J^{b}_{i} J^{c}_{j}\,\psi \;+\; \lambda\, J^{a}\,\psi\,,
+  \label{eq:yangian}
+\end{equation}
+where $\lambda$ is a constant which we take to be whatever makes the equation work.
+\end{definition}
+
+\begin{lemma}\label{lem:planes}
+Every solution of~\eqref{eq:yangian} is an orientifold plane in the interstellar medium, up to a (possibly trivial) gauge transformation.
+\end{lemma}
+
+\begin{proof}
+Obvious. Alternatively, left as an exercise for the reader.
+\end{proof}
+
+The consequence of Lemma~\ref{lem:planes} is that the tension of the orientifold plane is fixed by the density of the interstellar medium. Explicitly, we find
+\begin{equation}
+  T_{\mathrm{O}p} \;=\; \pm\, 2^{p-5}\, T_{\mathrm{D}p}\,\exp\!\left(-\frac{\rho_{\mathrm{ISM}}}{\Lambda_{\mathrm{Yang}}}\right),
+  \label{eq:tension}
+\end{equation}
+which agrees with the standard result in the limit where the interstellar medium is replaced by nothing at all. In the opposite limit, where the interstellar medium is replaced by something, equation~\eqref{eq:tension} predicts a measurable, if small, deviation. This deviation has not been measured. We regard this as a strength of the model.
+
+\section{Fragmentation Functions and the $\AdS_m/S^n$ Correspondence}
+\label{sec:frag}
+
+We now classify fragmentation functions $D_{h/q}(z,\mu^2)$. Following standard practice we organize them by their moments,
+\begin{equation}
+  \mathcal{M}_k(\mu^2) \;=\; \int_0^1 dz\; z^{k-1}\, D_{h/q}(z,\mu^2)\,,
+\end{equation}
+and note that the evolution with $\mu$ is governed by the DGLAP kernel $P_{qq}$. The classification then proceeds as follows.
+
+\begin{theorem}\label{thm:frag}
+Fragmentation functions are in one-to-one correspondence with boundary conditions of the $\AdS_m/S^n$ correspondence, where $m+n=10$ whenever convenient and $m+n=11$ otherwise.
+\end{theorem}
+
+\begin{proof}
+Consider the generating functional
+\begin{equation}
+  Z[D] \;=\; \int \mathcal{D}\phi\;\exp\!\Big( -S_{\AdS_m\times S^n}[\phi] + \int_{\partial\AdS_m} D\,\mathcal{O}\Big)\,.
+\end{equation}
+The result follows by inspection and a suitable choice of $\mathcal{O}$.
+\end{proof}
+
+The $\AdS_m/S^n$ correspondence thus emerges as the unique holographic dual of anything that fragments. In particular, setting $m=5$ and $n=5$ recovers the well-known case, and setting $m=n=0$ recovers the even better-known case of no physics. We leave the generalization to $m,n\in\mathbb{C}$ for future work.
+
+\section{Cosmic Rays, Inflation, and Dilation Symmetry}
+\label{sec:cosmic}
+
+While evaluating cosmic rays in the early universe, we are led to consider the effective action
+\begin{equation}
+  S \;=\; \int d^4x \sqrt{-g}\left[\frac{M_{\mathrm{Pl}}^2}{2} R \;-\; \frac{1}{2}(\partial\phi)^2 \;-\; V(\phi)\right] \;+\; S_{\mathrm{CR}}\,,
+  \label{eq:action}
+\end{equation}
+where $S_{\mathrm{CR}}$ is the action for cosmic rays and is, for our purposes, a black box. The inflaton potential is taken to be
+\begin{equation}
+  V(\phi) \;=\; V_0\left(1 - e^{-\sqrt{2/3}\,\phi/M_{\mathrm{Pl}}}\right)^{2},
+\end{equation}
+as is conventional, because it is conventional.
+
+\begin{theorem}[Main Result]\label{thm:main}
+A check of inflation at the Planck scale can be incorporated into a compactification of duality in longitudinal models of dark energy (taking into account M-Theory), by dilation symmetry.
+\end{theorem}
+
+\begin{proof}
+Under the dilation $x^\mu \to e^{\sigma} x^\mu$, the action~\eqref{eq:action} transforms as
+\begin{equation}
+  \delta_\sigma S \;=\; \sigma \int d^4x\; \partial_\mu\!\big(x^\mu \mathcal{L}\big) \;+\; \mathcal{O}(\sigma^2)\,.
+  \label{eq:dilation}
+\end{equation}
+Compactifying duality on a circle of radius $R$ and taking $R \to \alpha'/R$, we find that the longitudinal modes of the dark energy sector acquire a mass
+\begin{equation}
+  m_L^2 \;=\; \frac{\Lambda_{\mathrm{DE}}}{M_{\mathrm{Pl}}^2}\left(R^2 + \frac{\alpha'^2}{R^2}\right)\,.
+  \label{eq:mass}
+\end{equation}
+This is invariant under $R\to\alpha'/R$ and hence under the dilation~\eqref{eq:dilation}. The M-Theory contribution enters through the eleventh dimension, which, as usual, is absent from~\eqref{eq:mass} but nonetheless essential. The check of inflation follows from evaluating~\eqref{eq:mass} at the Planck scale, where $m_L^2 = 2\Lambda_{\mathrm{DE}}\alpha'/M_{\mathrm{Pl}}^2$, which is manifestly of order one in appropriate units.
+\end{proof}
+
+\begin{remark}
+The phrase ``in appropriate units'' should be understood as ``in units where the result is of order one.''
+\end{remark}
+
+\section{A Landau--Ginzburg Model and the Class of Planck Models}
+\label{sec:lg}
+
+Recently, work on a Landau--Ginzburg model has opened up a leading class of Planck models~\cite{Vafa:1996,Gepner:1987}. The model is defined by the superpotential
+\begin{equation}
+  W(\Phi_1,\dots,\Phi_5) \;=\; \sum_{i=1}^{5}\Phi_i^{5}\,,
+  \label{eq:LG}
+\end{equation}
+which, via the Gepner construction, flows in the infrared to the quintic threefold at the Gepner point. The chiral ring is
+\begin{equation}
+  \mathcal{R} \;=\; \mathbb{C}[\Phi_1,\dots,\Phi_5]\big/\big(\partial_i W\big) \;=\; \mathbb{C}[\Phi_1,\dots,\Phi_5]\big/\big(\Phi_i^{4}\big)\,,
+\end{equation}
+and the central charge is
+\begin{equation}
+  c \;=\; 3\sum_{i=1}^{5}\left(1 - \frac{2}{5}\right) \;=\; 9\,.
+\end{equation}
+The reader will note that this agrees with the central charge of a Calabi--Yau threefold sigma model, as it should. The ``Planck'' appellation is justified on the grounds that every energy scale in the model is the Planck scale, or its inverse, or one over a large number.
+
+\section{Evidence for Type IIB}
+\label{sec:iib}
+
+Inspired by the above, we find evidence for type IIB. The relevant low-energy effective action in ten dimensions is
+\begin{equation}
+  S_{\mathrm{IIB}} \;=\; \frac{1}{2\kappa_{10}^2}\int d^{10}x\sqrt{-g}\left[R - \frac{\partial_\mu\tau\,\partial^\mu\bar\tau}{2(\Im\tau)^2} - \frac{|G_3|^2}{12\,\Im\tau} - \frac{|F_5|^2}{4\cdot 5!}\right] + S_{\mathrm{CS}}\,,
+  \label{eq:IIB}
+\end{equation}
+where $\tau = C_0 + i e^{-\phi}$ is the axio-dilaton and $S_{\mathrm{CS}}$ is the Chern--Simons term. The instanton of the title is the D$(-1)$-brane, whose action is
+\begin{equation}
+  S_{\mathrm{inst}} \;=\; \frac{2\pi}{g_s} \;-\; 2\pi i\, C_0\,.
+  \label{eq:inst}
+\end{equation}
+Evidence for type IIB is then obtained by observing that~\eqref{eq:inst} is invariant under the $SL(2,\mathbb{Z})$ transformation
+\begin{equation}
+  \tau \;\to\; \frac{a\tau + b}{c\tau + d}\,,\qquad ad - bc = 1\,,
+\end{equation}
+up to the usual caveats, which we are happy to leave unstated. This is consistent with each of the following: (i) the Landau--Ginzburg model of Section~\ref{sec:lg}; (ii) the cosmic rays of Section~\ref{sec:cosmic}; (iii) the authors' prior beliefs.
+
+\section{Conclusions}
+\label{sec:concl}
+
+In this paper we have analyzed an instanton. We found that it is, as expected, an instanton. Using Yangian symmetric harmonic analysis we understood orientifold planes in the interstellar medium, and from the classification of fragmentation functions we studied the $\AdS_m/S^n$ correspondence. We derived that a check of inflation at the Planck scale can be incorporated into a compactification of duality in longitudinal models of dark energy, and we found evidence for type IIB.
+
+Our results are similar to work done by Witten~\cite{Witten:1998}. It would be interesting to determine the sense in which they are similar. It would be even more interesting to determine whether Witten agrees.
+
+\section*{Acknowledgments}
+
+We thank the interstellar medium for its patience, and the anonymous referee for the suggestion that we add more equations. This work was supported in part by a grant from the Foundation for Funding Things.
+
+\begin{thebibliography}{99}
+
+\bibitem{Witten:1998}
+E.~Witten, ``Anti-de Sitter space and holography,'' Adv.\ Theor.\ Math.\ Phys.\ \textbf{2} (1998) 253, \href{https://arxiv.org/abs/hep-th/9802150}{hep-th/9802150}.
+
+\bibitem{Maldacena:1997}
+J.~M.~Maldacena, ``The large $N$ limit of superconformal field theories and supergravity,'' Adv.\ Theor.\ Math.\ Phys.\ \textbf{2} (1998) 231, \href{https://arxiv.org/abs/hep-th/9711200}{hep-th/9711200}.
+
+\bibitem{Vafa:1996}
+C.~Vafa, ``Evidence for F-theory,'' Nucl.\ Phys.\ B \textbf{469} (1996) 403, \href{https://arxiv.org/abs/hep-th/9602022}{hep-th/9602022}.
+
+\bibitem{Drinfeld:1985}
+V.~G.~Drinfeld, ``Hopf algebras and the quantum Yang--Baxter equation,'' Sov.\ Math.\ Dokl.\ \textbf{32} (1985) 254.
+
+\bibitem{Gepner:1987}
+D.~Gepner, ``Space-time supersymmetry in compactified string theory and superconformal models,'' Nucl.\ Phys.\ B \textbf{296} (1988) 757.
+
+\end{thebibliography}
+
+\end{document}

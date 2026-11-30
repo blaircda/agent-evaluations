@@ -1,0 +1,30 @@
+\contentsline {section}{\numberline {1}Introduction}{2}{section.1}%
+\contentsline {paragraph}{Summary of results.}{3}{section*.2}%
+\contentsline {paragraph}{Conventions.}{3}{section*.3}%
+\contentsline {section}{\numberline {2}Preliminaries: the instanton as a point in $\mathrm {AdS}_5$}{3}{section.2}%
+\contentsline {paragraph}{Dictionary for M-theory.}{4}{section*.4}%
+\contentsline {section}{\numberline {3}Yangian harmonic analysis and a dilute gas of orientifold planes}{4}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Yangian symmetry}{4}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Harmonic analysis on the instanton moduli space}{4}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Orientifold planes}{5}{subsection.3.3}%
+\contentsline {paragraph}{The dilute limit.}{5}{section*.5}%
+\contentsline {section}{\numberline {4}Fragmentation functions and the $\mathrm {AdS}_m/S^n$ correspondence}{5}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Evolution and classification}{5}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Mass formula on $\mathrm {AdS}_m\times S^n$}{6}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}The orientifold quotient}{7}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.4}Strong coupling}{7}{subsection.4.4}%
+\contentsline {section}{\numberline {5}Inflation at the Planck scale from the instanton-corrected dilaton}{7}{section.5}%
+\contentsline {subsection}{\numberline {5.1}An effective potential from one instanton}{7}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Slow roll}{8}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Cosmic rays in the early universe}{9}{subsection.5.3}%
+\contentsline {section}{\numberline {6}Compactification, duality and longitudinal dark energy}{9}{section.6}%
+\contentsline {subsection}{\numberline {6.1}The longitudinal mode}{9}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Duality and the shift symmetry}{9}{subsection.6.2}%
+\contentsline {subsection}{\numberline {6.3}Late times}{9}{subsection.6.3}%
+\contentsline {subsection}{\numberline {6.4}Landau--Ginzburg points and Planck models}{10}{subsection.6.4}%
+\contentsline {section}{\numberline {7}Evidence for type IIB}{10}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Matching of the instanton action}{10}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}The $R^4$ coupling and $\mathrm {SL}(2,\mathbb Z)$}{10}{subsection.7.2}%
+\contentsline {subsection}{\numberline {7.3}Consistency with the orientifold}{11}{subsection.7.3}%
+\contentsline {section}{\numberline {8}Relation to the work of Witten}{11}{section.8}%
+\contentsline {section}{\numberline {9}Discussion}{11}{section.9}%
